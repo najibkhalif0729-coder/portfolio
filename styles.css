@@ -1,0 +1,23 @@
+h1 {
+    color: white;
+    font-size: 50px;
+}
+
+body {
+    font-family: cursive;
+    background-color: teal;
+}
+section { 
+    width: 80%;
+    background-color: ;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.Card{
+    width: 300px;
+    background-color: blue;
+    padding: 8px;
+}
